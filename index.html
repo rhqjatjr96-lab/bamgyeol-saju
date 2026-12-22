@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>밤결사주 | 밤에 혼자 읽는 한지 사주 리포트 · 무료 사주 · 2027 정미년 신년운세</title>
-<meta name="description" content="가입 없이 무료로 보는 사주 한 장, 그리고 복붙 AI 풀이가 아닌 생년월일시 기준 '내 인생 설명서 3줄'과 2027 정미년 신호등 달력. 한지·금박 PDF 4쪽 '2027 정밀 신년운세' 오픈 50% 14,900원. 카카오뱅크 입금 후 DM 신청.">
+<meta name="description" content="가입 없이 무료로 보는 사주 한 장, 그리고 생년월일시 기준 '내 인생 설명서 3줄'과 2027 정미년 신호등 달력. 한지·금박 PDF 4쪽 '2027 정밀 신년운세' 14,900원. 카카오뱅크 입금 후 DM 신청.">
 <meta name="theme-color" content="#0F151F">
 <meta name="color-scheme" content="dark light">
 <meta name="format-detection" content="telephone=no">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="밤결사주">
 <meta property="og:title" content="밤결사주 | 밤에 혼자 읽는 한지 사주 리포트">
-<meta property="og:description" content="무료 사주 한 장으로 내 원국과 2027 정미년 한 줄을 먼저 보고, 4쪽 한지 리포트로 이어서 보세요. 오픈 50% · 2027 정밀 신년운세 14,900원.">
+<meta property="og:description" content="무료 사주 한 장으로 내 원국과 2027 정미년 한 줄을 먼저 보고, 4쪽 한지 리포트로 이어서 보세요. 2027 정밀 신년운세 14,900원.">
 <meta property="og:image" content="https://rhqjatjr96-lab.github.io/bamgyeol-saju/assets/og-image.jpg">
 <meta property="og:url" content="https://rhqjatjr96-lab.github.io/bamgyeol-saju/">
 <meta property="og:image:width" content="1200">
@@ -19,7 +19,7 @@
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="밤결사주 | 밤에 혼자 읽는 한지 사주 리포트">
-<meta name="twitter:description" content="무료 사주 한 장으로 내 원국과 2027 정미년 한 줄을 먼저 보고, 4쪽 한지 리포트로 이어서 보세요. 오픈 50% 14,900원.">
+<meta name="twitter:description" content="무료 사주 한 장으로 내 원국과 2027 정미년 한 줄을 먼저 보고, 4쪽 한지 리포트로 이어서 보세요. 2027 정밀 신년운세 14,900원.">
 <meta name="twitter:image" content="https://rhqjatjr96-lab.github.io/bamgyeol-saju/assets/og-image.jpg">
 <link rel="canonical" href="https://rhqjatjr96-lab.github.io/bamgyeol-saju/">
 <link rel="icon" type="image/png" href="favicon.png">
@@ -102,7 +102,7 @@ section[id]{scroll-margin-top:10px}
 .brand img{width:28px;height:28px;border-radius:50%;box-shadow:0 0 0 1px rgba(216,179,106,.55)}
 .brand b{font-family:var(--serif);font-weight:800;font-size:19px;letter-spacing:-.02em;color:var(--gold-ll)}
 .brand span{font-family:var(--sans);font-size:9.5px;letter-spacing:.22em;color:var(--txt-mute);margin-left:2px}
-.top-nav{display:none;align-items:center;gap:24px;font-family:var(--sans);font-size:12.5px;letter-spacing:.04em}
+.top-nav{display:none;align-items:center;gap:21px;font-family:var(--sans);font-size:12.5px;letter-spacing:.04em}
 .top-nav a{color:var(--txt-soft);text-decoration:none;transition:color .15s}
 .top-nav a:hover{color:var(--gold-l)}
 .top-nav .nav-cta{
@@ -159,18 +159,13 @@ section[id]{scroll-margin-top:10px}
 }
 .hero-sub b{color:var(--gold-l);font-weight:700}
 .hero-ctas{display:flex;flex-direction:column;gap:11px;max-width:340px;margin:28px auto 0}
-.hero-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;margin:20px auto 0;max-width:360px}
+.hero-chips{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:0 15px;margin:24px auto 0;max-width:420px}
 .hero-chips li{
-  font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:.02em;color:#E6D3A4;
-  border:1px solid rgba(216,179,106,.3);background:rgba(216,179,106,.07);
-  padding:6px 11px;border-radius:999px;line-height:1.4;white-space:nowrap;
+  position:relative;font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:.08em;color:#C2B9A6;
+  line-height:1.8;white-space:nowrap;
 }
-.hero-free{
-  display:inline-flex;align-items:center;gap:6px;margin-top:18px;
-  font-family:var(--sans);font-size:12.5px;font-weight:700;letter-spacing:.01em;color:var(--gold-l);
-  text-decoration:underline;text-decoration-color:rgba(216,179,106,.55);text-underline-offset:4px;
-}
-.hero-free:hover{color:var(--gold-ll)}
+.hero-chips li + li::before{content:"·";position:absolute;left:-10px;color:rgba(216,179,106,.7)}
+.hero-free{display:none}
 
 /* buttons */
 .btn{
@@ -184,9 +179,9 @@ section[id]{scroll-margin-top:10px}
 .btn-primary{
   color:#1A1305;border:1px solid rgba(255,241,205,.62);
   background:linear-gradient(180deg,#F5E0AB 0%,#D9B46B 48%,#BA8E48 100%);
-  box-shadow:0 12px 30px rgba(216,179,106,.26),inset 0 1px 0 rgba(255,255,255,.5);
+  box-shadow:0 10px 26px rgba(216,179,106,.2),inset 0 1px 0 rgba(255,255,255,.5);
 }
-.btn-primary:hover{transform:translateY(-1px);box-shadow:0 16px 36px rgba(216,179,106,.36),inset 0 1px 0 rgba(255,255,255,.55)}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:0 14px 32px rgba(216,179,106,.28),inset 0 1px 0 rgba(255,255,255,.55)}
 .btn-primary:active{transform:translateY(0)}
 .btn-ghost{
   color:var(--gold-l);border:1px solid rgba(216,179,106,.5);
@@ -205,10 +200,10 @@ section[id]{scroll-margin-top:10px}
 /* ---------- Section heads ---------- */
 .sec-head{text-align:center;max-width:620px;margin:0 auto}
 .sec-title{
-  margin-top:14px;font-family:var(--serif);font-weight:800;letter-spacing:-.025em;
-  font-size:clamp(27px,7.4vw,40px);line-height:1.3;color:#F7F2E7;word-break:keep-all;
+  margin-top:14px;font-family:var(--serif);font-weight:800;letter-spacing:-.03em;
+  font-size:clamp(27px,7.4vw,40px);line-height:1.32;color:#F7F2E7;word-break:keep-all;
 }
-.sec-desc{margin:14px auto 0;font-size:14.5px;line-height:1.85;color:var(--txt-soft);max-width:460px;word-break:keep-all}
+.sec-desc{margin:15px auto 0;font-size:14.5px;line-height:1.9;color:var(--txt-soft);max-width:470px;word-break:keep-all}
 
 /* ---------- Free instant saju (#muryo, hanji paper) ---------- */
 .muryo{
@@ -344,6 +339,35 @@ section[id]{scroll-margin-top:10px}
 .mr-cta-sub{margin-top:9px;font-family:var(--sans);font-size:11.5px;color:#7A6C56}
 .mr-cta-sub b{color:#8C5A18;font-family:var(--serif);font-size:13px;font-weight:800}
 
+/* ---------- Editorial guide (사주 읽는 법) ---------- */
+.guide{
+  position:relative;color:var(--ink);padding:30px 0 72px;
+  background:var(--paper) url("assets/hanji-light.webp") center/cover no-repeat;
+}
+.guide::before{
+  content:"";position:absolute;top:0;left:0;right:0;height:1px;
+  background:linear-gradient(90deg,transparent,rgba(140,106,46,.5),transparent);
+}
+.guide .sec-title{color:var(--ink)}
+.guide .sec-desc{color:var(--muted)}
+.guide-grid{max-width:840px;margin:28px auto 0;border-top:1px solid #CDBB97}
+.guide-item{
+  display:grid;grid-template-columns:32px 1fr;column-gap:10px;align-items:start;
+  padding:19px 2px 18px;border-bottom:1px solid #CDBB97;
+}
+.g-no{
+  font-family:var(--serif);font-weight:800;font-size:11.5px;letter-spacing:.04em;
+  color:#96702F;line-height:2.1;
+}
+.guide-item h3{
+  font-family:var(--serif);font-weight:800;font-size:17px;letter-spacing:-.02em;
+  color:#1F1A14;line-height:1.5;word-break:keep-all;
+}
+.guide-item p{
+  grid-column:2;margin-top:5px;font-size:14px;line-height:1.88;color:#54493A;word-break:keep-all;
+}
+.guide-item p b{color:#241F18;font-weight:800}
+
 /* ---------- Principles (밤결사주의 기준) ---------- */
 .principles{position:relative;background:linear-gradient(180deg,#0A0F17 0%,#0E1520 100%);padding:62px 0 38px}
 .principles-grid{display:grid;gap:11px;max-width:900px;margin:28px auto 0}
@@ -454,70 +478,64 @@ section[id]{scroll-margin-top:10px}
 }
 .btn-paper:hover{background:#FCF9F1}
 
-/* ---------- Pricing ---------- */
+/* ---------- Pricing (editorial price list) ---------- */
 .pricing{
-  position:relative;padding:76px 0 74px;
-  background:radial-gradient(95% 55% at 50% 0%,#1B2739 0%,#101825 52%,#0A0F17 100%);
+  position:relative;padding:80px 0 78px;
+  background:radial-gradient(90% 48% at 50% 0%,#172233 0%,#0E141F 58%,#090D14 100%);
 }
 .pricing::before{
   content:"";position:absolute;top:0;left:0;right:0;height:1px;
-  background:linear-gradient(90deg,transparent,rgba(216,179,106,.5),transparent);
+  background:linear-gradient(90deg,transparent,rgba(216,179,106,.36),transparent);
 }
-.price-grid{display:grid;gap:14px;margin-top:32px}
+.price-grid{display:grid;gap:0;margin-top:34px;border-top:1px solid rgba(216,179,106,.28)}
 .price-card{
   position:relative;display:flex;flex-direction:column;align-items:stretch;gap:9px;width:100%;
-  padding:22px 19px 18px;border-radius:18px;text-align:left;cursor:pointer;
-  background:linear-gradient(180deg,rgba(32,45,63,.82) 0%,rgba(16,24,36,.94) 100%);
-  border:1px solid rgba(216,179,106,.22);
-  box-shadow:0 16px 36px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.05);
-  transition:border-color .16s ease,box-shadow .16s ease,transform .16s ease,background .16s ease;
+  padding:24px 2px 21px;border:0;border-bottom:1px solid rgba(216,179,106,.28);border-radius:0;text-align:left;cursor:pointer;
+  background:none;color:inherit;
+  transition:background .18s ease;
   -webkit-tap-highlight-color:transparent;
 }
-.price-card:hover{border-color:rgba(216,179,106,.6);transform:translateY(-2px)}
-.price-card.is-best{border-color:rgba(216,179,106,.55);background:linear-gradient(180deg,rgba(46,58,72,.86) 0%,rgba(20,28,40,.96) 100%)}
-.price-card[aria-pressed="true"]{
-  border-color:var(--gold-l);
-  box-shadow:0 0 0 1px var(--gold-l),0 18px 42px rgba(216,179,106,.2),inset 0 1px 0 rgba(255,255,255,.08);
-  background:linear-gradient(180deg,rgba(55,64,72,.9) 0%,rgba(24,30,40,.97) 100%);
+.price-card:hover{background:rgba(216,179,106,.04)}
+.price-card[aria-pressed="true"]{background:linear-gradient(180deg,rgba(216,179,106,.1) 0%,rgba(216,179,106,.015) 100%)}
+.price-card[aria-pressed="true"]::before{
+  content:"";position:absolute;left:0;right:0;top:-1px;height:2px;
+  background:linear-gradient(90deg,var(--gold-l),rgba(216,179,106,.15));
 }
-.pc-badge{
-  position:absolute;top:-11px;right:16px;
-  font-family:var(--sans);font-size:10px;font-weight:700;letter-spacing:.14em;color:#1A1407;
-  background:linear-gradient(180deg,#F5E2AE,#C99F58);padding:5px 11px;border-radius:999px;line-height:1.3;
-  box-shadow:0 6px 16px rgba(216,179,106,.3);
+.pc-kicker{
+  font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.16em;
+  color:var(--gold);line-height:1.5;
 }
 .pc-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
-.pc-name{font-family:var(--serif);font-weight:800;font-size:20px;letter-spacing:-.02em;color:#F7F2E7;line-height:1.35}
-.pc-meta{font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:.04em;color:var(--gold);border:1px solid rgba(216,179,106,.32);padding:3px 8px;border-radius:7px;line-height:1.5;white-space:nowrap}
-.pc-desc{font-size:13.5px;line-height:1.7;color:var(--txt-soft);word-break:keep-all}
-.pc-price{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin-top:4px}
-.pc-old{font-family:var(--sans);font-size:13px;color:#8F97A3;text-decoration:line-through;text-decoration-color:rgba(200,130,120,.7)}
-.pc-now{font-family:var(--serif);font-weight:800;font-size:35px;line-height:1.1;letter-spacing:-.02em;color:var(--gold-l)}
-.pc-now small{font-size:17px;font-weight:700;margin-left:1px}
-.pc-off{font-family:var(--sans);font-size:10px;font-weight:700;letter-spacing:.06em;color:#EBCF8E;background:rgba(216,179,106,.13);border:1px solid rgba(216,179,106,.3);padding:3px 7px;border-radius:6px;line-height:1.4}
+.pc-name{font-family:var(--serif);font-weight:800;font-size:21px;letter-spacing:-.025em;color:#F7F2E7;line-height:1.35}
+.pc-meta{font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:.06em;color:#B9AE95;line-height:1.6;white-space:nowrap}
+.pc-desc{font-size:13.5px;line-height:1.8;color:var(--txt-soft);word-break:keep-all;max-width:420px}
+.pc-price{display:flex;align-items:baseline;justify-content:space-between;gap:6px 12px;flex-wrap:wrap;margin-top:3px}
+.pc-now{font-family:var(--serif);font-weight:800;font-size:31px;line-height:1.15;letter-spacing:-.02em;color:var(--gold-ll)}
+.pc-now small{font-size:16px;font-weight:700;margin-left:2px}
+.pc-unit{font-family:var(--sans);font-size:11px;letter-spacing:.03em;color:#939AA6;line-height:1.6}
 .pc-pick{
-  display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:6px;padding-top:13px;
-  border-top:1px dashed rgba(216,179,106,.22);
-  font-family:var(--sans);font-size:12.5px;font-weight:700;color:#CFC8B8;
+  display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:5px;padding-top:13px;
+  border-top:1px solid rgba(216,179,106,.16);
+  font-family:var(--sans);font-size:12.5px;font-weight:700;color:#B9B1A1;
 }
-.pc-radio{position:relative;flex:none;width:20px;height:20px;border-radius:50%;border:1.5px solid rgba(216,179,106,.55);background:#0C121B;transition:background .15s,border-color .15s}
+.pc-radio{position:relative;flex:none;width:19px;height:19px;border-radius:50%;border:1.5px solid rgba(216,179,106,.5);background:transparent;transition:background .15s,border-color .15s}
 .price-card[aria-pressed="true"] .pc-radio{background:linear-gradient(180deg,#F3DDA6,#C79E57);border-color:#F3DDA6}
 .price-card[aria-pressed="true"] .pc-radio::after{
-  content:"";position:absolute;left:6px;top:3px;width:5px;height:9px;border:solid #1A1305;border-width:0 2px 2px 0;transform:rotate(42deg);
+  content:"";position:absolute;left:5.5px;top:3px;width:5px;height:9px;border:solid #1A1305;border-width:0 2px 2px 0;transform:rotate(42deg);
 }
 .price-card[aria-pressed="true"] .pc-pick{color:var(--gold-l)}
 .addon-note{
-  display:flex;align-items:flex-start;gap:12px;margin-top:16px;padding:16px 17px;border-radius:16px;
-  background:linear-gradient(90deg,rgba(216,179,106,.11),rgba(216,179,106,.03));
-  border:1px solid rgba(216,179,106,.3);border-left:3px solid var(--gold);
+  display:flex;align-items:flex-start;gap:12px;margin-top:22px;padding:0 2px;
+  background:none;border:0;border-radius:0;
 }
 .addon-plus{
-  flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;margin-top:2px;
-  background:linear-gradient(180deg,#F3DDA6,#C79E57);color:#1A1305;font-family:var(--sans);font-weight:700;font-size:18px;line-height:1;
+  flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;margin-top:1px;
+  background:none;border:1px solid rgba(216,179,106,.5);color:var(--gold-l);
+  font-family:var(--serif);font-weight:700;font-size:15px;line-height:1;
 }
-.addon-note strong{display:block;font-family:var(--serif);font-weight:800;font-size:16px;color:#F5EBD4;letter-spacing:-.01em}
+.addon-note strong{display:block;font-family:var(--serif);font-weight:800;font-size:16px;color:#F1E7D2;letter-spacing:-.015em}
 .addon-note strong em{font-style:normal;color:var(--gold-l)}
-.addon-note small{display:block;margin-top:3px;font-family:var(--sans);font-size:12px;line-height:1.65;color:var(--txt-soft)}
+.addon-note small{display:block;margin-top:4px;font-family:var(--sans);font-size:12px;line-height:1.7;color:var(--txt-soft)}
 
 /* ---------- Order form ---------- */
 .order{position:relative;background:linear-gradient(180deg,#0A0F17 0%,#101724 100%);padding:74px 0 72px}
@@ -822,9 +840,14 @@ section[id]{scroll-margin-top:10px}
   .muryo .mf-grid{gap:14px}
 }
 @media (min-width:760px){
+  .guide-grid{display:grid;grid-template-columns:1fr 1fr;column-gap:46px}
+  .guide-item{padding:21px 2px 20px}
   .principles-grid{grid-template-columns:repeat(3,1fr);gap:14px}
   .principle{padding:22px 20px 20px 22px}
   .price-grid{grid-template-columns:repeat(3,1fr)}
+  .price-card{padding:26px 24px 22px}
+  .price-card + .price-card{border-left:1px solid rgba(216,179,106,.16)}
+  .addon-note{padding:0}
   .mf-grid{grid-template-columns:1.25fr .78fr 1.3fr .78fr}
   .mf-grid .mf-hour,.mf-grid .mf-gender{grid-column:auto}
 }
@@ -870,12 +893,13 @@ section[id]{scroll-margin-top:10px}
     </a>
     <div class="top-nav">
       <a href="#muryo">무료 사주</a>
+      <a href="#guide">사주 읽는 법</a>
       <a href="#sample">샘플</a>
-      <a href="#pricing">가격</a>
+      <a href="#pricing">리포트</a>
       <a href="#pay">입금 안내</a>
       <a class="nav-cta" href="#muryo">무료 보기</a>
     </div>
-    <a class="top-cta-m" href="#order">신청하기</a>
+    <a class="top-cta-m" href="#order">신청서</a>
   </nav>
 
   <div class="hero-inner">
@@ -884,19 +908,18 @@ section[id]{scroll-margin-top:10px}
     </div>
     <span class="eyebrow">BAMGYEOL SAJU · 2027 정미년</span>
     <h1>밤에 혼자 읽는<span class="gold-line">한지 사주 리포트</span></h1>
-    <p class="hero-sub">복붙 AI 풀이가 아닌, 생년월일시 기준 <b>'내 인생 설명서 3줄'</b>과 2027 정미년 신호등 달력</p>
+    <p class="hero-sub">생년월일시로 세운 원국에서 <b>'내 인생 설명서 3줄'</b>과 2027 정미년 신호등 달력까지 — 궁금한 것부터 천천히 풀어드립니다.</p>
 
     <div class="hero-ctas">
       <a class="btn btn-primary" href="#muryo">무료로 내 사주 한 장 보기</a>
-      <a class="btn btn-ghost" href="#sample">4페이지 샘플 보기</a>
+      <a class="btn btn-ghost" href="#sample">4쪽 샘플 먼저 보기</a>
     </div>
 
     <ul class="hero-chips" aria-label="핵심 안내">
       <li>근거부터 보여드립니다</li>
-      <li>정밀 신년운세 14,900원</li>
       <li>한지 PDF 4쪽</li>
+      <li>14,900원</li>
     </ul>
-    <a class="hero-free" href="#muryo">가입 없이, 무료로 내 사주 한 장 먼저 보기 ↓</a>
   </div>
 </header>
 
@@ -906,7 +929,7 @@ section[id]{scroll-margin-top:10px}
     <div class="sec-head">
       <span class="eyebrow on-paper">FREE · 무료 사주 한 장</span>
       <h2 class="sec-title" id="muryo-title">무료로 먼저 보세요</h2>
-      <p class="sec-desc">생년월일과 태어난 시간만 넣으면 <b>내 사주 원국(년·월·일·시)</b>과 <b>2027 정미년 한 줄</b>을 바로 읽어드려요. 가입·결제 없이, 이 브라우저 안에서만 계산합니다.</p>
+      <p class="sec-desc">생년월일과 태어난 시간만 넣으면 <b>내 사주 원국(년·월·일·시)</b>과 <b>2027 정미년 한 줄</b>을 바로 읽어드립니다. 가입도 결제도 없이, 입력한 정보는 이 브라우저 안에서만 계산합니다.</p>
     </div>
 
     <form class="muryo-form" id="muryoForm" novalidate>
@@ -984,6 +1007,39 @@ section[id]{scroll-margin-top:10px}
     </form>
 
     <article class="muryo-result" id="muryoResult" hidden aria-live="polite"></article>
+  </div>
+</section>
+
+<!-- ============ EDITORIAL GUIDE (사주 읽는 법) ============ -->
+<section class="guide" id="guide" aria-labelledby="guide-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow on-paper">사주 읽는 법</span>
+      <h2 class="sec-title" id="guide-title">궁금한 것만 짧게</h2>
+      <p class="sec-desc">처음 사주를 펼쳐 보는 분들이 가장 많이 묻는 네 가지를 짧게 정리했습니다.</p>
+    </div>
+    <ol class="guide-grid">
+      <li class="guide-item">
+        <span class="g-no" aria-hidden="true">01</span>
+        <h3>일간(日干)이란?</h3>
+        <p>태어난 날의 천간 한 글자로, <b>‘나’를 뜻하는 글자</b>입니다. 태어난 해의 띠(년지)보다 훨씬 정확하게 나를 설명합니다.</p>
+      </li>
+      <li class="guide-item">
+        <span class="g-no" aria-hidden="true">02</span>
+        <h3>오행이 0개면 안 좋은 건가요?</h3>
+        <p>아닙니다. 비어 있는 칸은 약점이 아니라 <b>의식해서 채우면 균형이 잡히는 포인트</b>입니다.</p>
+      </li>
+      <li class="guide-item">
+        <span class="g-no" aria-hidden="true">03</span>
+        <h3>태어난 시간을 모르면 못 보나요?</h3>
+        <p>년·월·일 6글자만으로도 <b>핵심 흐름의 75~80%</b>는 다 보입니다. 시간은 나머지를 채워 주는 역할입니다.</p>
+      </li>
+      <li class="guide-item">
+        <span class="g-no" aria-hidden="true">04</span>
+        <h3>2027년 정미년(丁未)은 어떤 해?</h3>
+        <p>불(丁) 아래 마른 흙(未)이 놓인 해입니다. <b>‘확장’보다 ‘정리·구멍 막기’</b>가 유리합니다.</p>
+      </li>
+    </ol>
   </div>
 </section>
 
@@ -1129,7 +1185,7 @@ section[id]{scroll-margin-top:10px}
 
     <div class="sample-links">
       <a class="btn-paper" href="assets/bamgyeol-saju-sample-masked.pdf" target="_blank" rel="noopener">샘플 PDF 원본 보기</a>
-      <a class="btn-ink" href="#order">내 사주로 신청하기 →</a>
+      <a class="btn-ink" href="#order">신청서 작성하기 →</a>
     </div>
   </div>
 </section>
@@ -1138,61 +1194,60 @@ section[id]{scroll-margin-top:10px}
 <section class="pricing" id="pricing" aria-labelledby="pricing-title">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow">OPEN 50%</span>
-      <h2 class="sec-title" id="pricing-title">오픈 기념, 50% 할인가</h2>
-      <p class="sec-desc">정가에서 절반, 오픈 기간 한정가입니다. 카드를 누르면 아래 신청서에 자동으로 선택돼요.</p>
+      <span class="eyebrow">REPORTS · 한지 리포트</span>
+      <h2 class="sec-title" id="pricing-title">세 가지 한지 리포트</h2>
+      <p class="sec-desc">신청하신 생년월일시로 그분만을 위해 씁니다. 모든 리포트는 한지·금박 감성의 PDF로 보내드립니다.</p>
     </div>
 
     <div class="price-grid" role="group" aria-label="상품 가격표">
-      <button class="price-card is-best" type="button" data-tier="premium" aria-pressed="true">
-        <span class="pc-badge">BEST · 대표 상품</span>
+      <button class="price-card" type="button" data-tier="premium" aria-pressed="true">
+        <span class="pc-kicker">01 · 가장 많이 찾는 리포트</span>
         <span class="pc-top">
           <span class="pc-name">2027 정밀 신년운세</span>
           <span class="pc-meta">PDF 4쪽</span>
         </span>
         <span class="pc-desc">인생 설명서 3줄 · 오행 차트 · 1~12월 신호등 달력 · 멈출 것/시작할 것</span>
         <span class="pc-price">
-          <s class="pc-old">29,800원</s>
           <strong class="pc-now">14,900<small>원</small></strong>
-          <em class="pc-off">50% OFF</em>
+          <span class="pc-unit">4쪽 한지 PDF 소장본</span>
         </span>
-        <span class="pc-pick"><span class="pc-pick-txt">이 상품으로 신청하기</span><span class="pc-radio" aria-hidden="true"></span></span>
+        <span class="pc-pick"><span class="pc-pick-txt">이 리포트로 신청하기</span><span class="pc-radio" aria-hidden="true"></span></span>
       </button>
 
       <button class="price-card" type="button" data-tier="couple" aria-pressed="false">
+        <span class="pc-kicker">02 · 두 사람의 흐름</span>
         <span class="pc-top">
           <span class="pc-name">커플 궁합 / 재회 심화</span>
           <span class="pc-meta">PDF 5~6쪽</span>
         </span>
         <span class="pc-desc">두 사람의 궁합, 재회 가능성과 시기를 심화 분석</span>
         <span class="pc-price">
-          <s class="pc-old">58,000원</s>
           <strong class="pc-now">29,000<small>원</small></strong>
-          <em class="pc-off">50% OFF</em>
+          <span class="pc-unit">5~6쪽 한지 PDF 소장본</span>
         </span>
-        <span class="pc-pick"><span class="pc-pick-txt">이 상품으로 신청하기</span><span class="pc-radio" aria-hidden="true"></span></span>
+        <span class="pc-pick"><span class="pc-pick-txt">이 리포트로 신청하기</span><span class="pc-radio" aria-hidden="true"></span></span>
       </button>
 
       <button class="price-card" type="button" data-tier="daewoon" aria-pressed="false">
+        <span class="pc-kicker">03 · 긴 흐름을 한 번에</span>
         <span class="pc-top">
           <span class="pc-name">프리미엄 10년 대운 종합</span>
           <span class="pc-meta">PDF 8~10쪽</span>
         </span>
         <span class="pc-desc">앞으로 10년 대운의 흐름을 종합 분석 · 인생의 큰 방향</span>
         <span class="pc-price">
-          <s class="pc-old">98,000원</s>
           <strong class="pc-now">49,000<small>원</small></strong>
-          <em class="pc-off">50% OFF</em>
+          <span class="pc-unit">8~10쪽 한지 PDF 소장본</span>
         </span>
-        <span class="pc-pick"><span class="pc-pick-txt">이 상품으로 신청하기</span><span class="pc-radio" aria-hidden="true"></span></span>
+        <span class="pc-pick"><span class="pc-pick-txt">이 리포트로 신청하기</span><span class="pc-radio" aria-hidden="true"></span></span>
       </button>
     </div>
 
     <div class="addon-note">
       <span class="addon-plus" aria-hidden="true">+</span>
       <div>
-        <strong>커스텀 질문 추가 <em>+4,900원</em></strong>
-        <small>궁금한 질문 1가지를 더 깊게 답해드려요. 신청서에서 체크할 수 있어요. (집중 1:1 주제 추가 +9,900원)</small>
+        <strong>질문 한 가지 더하기 <em>+4,900원</em></strong>
+        <small>궁금한 질문 1가지를 더 깊게 풀어드립니다. 신청서에서 체크할 수 있어요.</small>
       </div>
     </div>
   </div>
@@ -1202,16 +1257,16 @@ section[id]{scroll-margin-top:10px}
 <section class="order" id="order" aria-labelledby="order-title">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow">ORDER FORM</span>
-      <h2 class="sec-title" id="order-title">복붙 신청서 만들기</h2>
-      <p class="sec-desc">칸을 채우면 보내실 DM이 자동으로 완성돼요. 빈칸 없이 채운 뒤 복사해 주세요.</p>
+      <span class="eyebrow">ORDER FORM · 신청서</span>
+      <h2 class="sec-title" id="order-title">신청서 작성</h2>
+      <p class="sec-desc">칸을 채우는 대로 보내실 메시지가 아래에 완성됩니다. 다 채운 뒤 복사해 주세요.</p>
     </div>
 
     <div class="order-layout">
       <form class="form-card" id="orderForm" novalidate autocomplete="on">
         <div class="field">
-          <label for="nick">입금자명 / 닉네임 <span class="req">필수</span></label>
-          <input class="input" id="nick" name="nick" type="text" placeholder="예: 밤결이" maxlength="20" autocomplete="nickname" enterkeyhint="next">
+          <label for="nick">성함 (입금자명과 동일) <span class="req">필수</span></label>
+          <input class="input" id="nick" name="nick" type="text" placeholder="홍길동" maxlength="20" autocomplete="name" enterkeyhint="next">
         </div>
 
         <div class="field">
@@ -1289,10 +1344,10 @@ section[id]{scroll-margin-top:10px}
         </label>
       </form>
 
-      <aside class="preview-card" aria-label="보낼 DM 미리보기">
+      <aside class="preview-card" aria-label="보낼 메시지 미리보기">
         <div class="pv-head">
-          <span class="pv-title">보낼 DM 미리보기</span>
-          <span class="pv-live">LIVE</span>
+          <span class="pv-title">보낼 메시지 미리보기</span>
+          <span class="pv-live">자동 완성</span>
         </div>
         <div class="pv-chosen">선택한 상품 <span id="chosenLine">2027 정밀 신년운세 · 14,900원</span></div>
         <pre class="pv-body" id="preview" tabindex="0" aria-label="DM로 보낼 신청 양식 미리보기"></pre>
@@ -1352,7 +1407,7 @@ section[id]{scroll-margin-top:10px}
       </li>
     </ol>
 
-    <p class="pay-note"><b>입금자명과 DM 닉네임을 같게</b> 적어주시면 확인이 빨라요 · 입금 확인 후 순차적으로 제작해 보내드립니다.</p>
+    <p class="pay-note"><b>신청서의 성함과 입금자명을 같게</b> 적어주시면 확인이 빨라요 · 입금 확인 후 순차적으로 제작해 보내드립니다.</p>
   </div>
 </section>
 
@@ -1389,8 +1444,8 @@ section[id]{scroll-margin-top:10px}
         <div class="answer">네. 위 4쪽 미리보기는 <b>14,900원 '2027 정밀 신년운세'</b>의 실제 발송본에서 이름과 생년월일만 가린 샘플입니다. 같은 구성으로 신청하신 분의 생년월일시에 맞춰 작성됩니다.</div>
       </details>
       <details class="faq-item">
-        <summary>오픈 50% 할인가는 언제까지인가요?</summary>
-        <div class="answer">오픈 기념 기간 한정 할인가예요. 정가는 2027 정밀 신년운세 29,800원 · 커플 궁합 / 재회 심화 58,000원 · 프리미엄 10년 대운 종합 98,000원입니다.</div>
+        <summary>가격은 어떻게 되나요?</summary>
+        <div class="answer">2027 정밀 신년운세 14,900원 · 커플 궁합 / 재회 심화 29,000원 · 프리미엄 10년 대운 종합 49,000원입니다. 질문을 하나 더하는 옵션은 +4,900원이고, 입금 금액은 신청서에 자동으로 합산됩니다.</div>
       </details>
     </div>
   </div>
@@ -1419,8 +1474,8 @@ section[id]{scroll-margin-top:10px}
 <!-- ============ MOBILE STICKY CTA ============ -->
 <div class="mobile-cta" id="mobileCta" aria-hidden="true">
   <div class="mc-info">
-    <small>가입·결제 없이 1초 확인</small>
-    <strong>정밀 신년운세 <em>14,900원</em></strong>
+    <small>2027 정미년 한지 리포트</small>
+    <strong>2027 정밀 신년운세 <em>14,900원</em></strong>
   </div>
   <a class="btn btn-primary" href="#muryo" tabindex="-1">무료 사주 보기</a>
 </div>
@@ -1467,9 +1522,9 @@ section[id]{scroll-margin-top:10px}
 
   /* ---------------- Data ---------------- */
   var TIERS = {
-    premium:  { name: '2027 정밀 신년운세',      dmName: '2027 정밀 신년운세 (PDF 4쪽)',     price: 14900, old: 29800 },
-    couple:   { name: '커플 궁합 / 재회 심화',    dmName: '커플 궁합 / 재회 심화 (PDF 5~6쪽)', price: 29000, old: 58000 },
-    daewoon:  { name: '프리미엄 10년 대운 종합',  dmName: '프리미엄 10년 대운 종합 (PDF 8~10쪽)', price: 49000, old: 98000 }
+    premium:  { name: '2027 정밀 신년운세',      dmName: '2027 정밀 신년운세 (PDF 4쪽)',     price: 14900 },
+    couple:   { name: '커플 궁합 / 재회 심화',    dmName: '커플 궁합 / 재회 심화 (PDF 5~6쪽)', price: 29000 },
+    daewoon:  { name: '프리미엄 10년 대운 종합',  dmName: '프리미엄 10년 대운 종합 (PDF 8~10쪽)', price: 49000 }
   };
   var ADDON_PRICE = 4900;
   var ACCOUNT = '3333-05-0450006';
@@ -1669,9 +1724,9 @@ section[id]{scroll-margin-top:10px}
         '</section>' +
 
         '<footer class="mr-cta">' +
-          '<p class="mr-cta-kicker">더 깊게 보고 싶으시다면 — 4쪽 한지 리포트로 이어서 보기</p>' +
+          '<p class="mr-cta-kicker">이어서 읽고 싶으시다면 — 4쪽 한지 리포트</p>' +
           '<a class="btn btn-ink mr-cta-btn" href="#pricing">4쪽 한지 리포트 보기 →</a>' +
-          '<p class="mr-cta-sub">2027 정밀 신년운세 PDF 4쪽 · 오픈 50% <b>14,900원</b></p>' +
+          '<p class="mr-cta-sub">2027 정밀 신년운세 · 한지 PDF 4쪽 · <b>14,900원</b></p>' +
         '</footer>' +
       '</div>';
   }
@@ -1771,7 +1826,7 @@ section[id]{scroll-margin-top:10px}
     lines.push('🌙 밤결사주 신청합니다');
     lines.push('');
     lines.push('· 상품: ' + t.dmName + ' · ' + won(t.price));
-    lines.push('· 입금자명: ' + (s.nick || '(미입력)'));
+    lines.push('· 성함(입금자명): ' + (s.nick || '(미입력)'));
     lines.push('· 생년월일: ' + (s.birth || '(미입력)') + ' (' + s.cal + ')');
     lines.push('· 태어난 시: ' + (s.time ? timeText(s.time) : '(미입력)'));
     lines.push('· 성별: ' + (s.gender || '(미입력)'));
@@ -1793,7 +1848,7 @@ section[id]{scroll-margin-top:10px}
       var on = card.dataset.tier === current;
       card.setAttribute('aria-pressed', on ? 'true' : 'false');
       var txt = card.querySelector('.pc-pick-txt');
-      if (txt) txt.textContent = on ? '선택됨 · 아래 신청서에 반영돼요' : '이 상품으로 신청하기';
+      if (txt) txt.textContent = on ? '선택됨 · 아래 신청서에 담겼어요' : '이 리포트로 신청하기';
     });
   }
   function render(){
@@ -1810,7 +1865,7 @@ section[id]{scroll-margin-top:10px}
   /* ---------------- Validation ---------------- */
   function validate(s){
     var miss = [];
-    if (!s.nick) miss.push({ id: 'nick', label: '입금자명/닉네임', el: nickEl });
+    if (!s.nick) miss.push({ id: 'nick', label: '성함 (입금자명과 동일)', el: nickEl });
     if (!/^\d{4}\.\d{2}\.\d{2}$/.test(s.birth)) miss.push({ id: 'birth', label: '생년월일 (예: 1991.03.15)', el: birthEl });
     if (!s.time) miss.push({ id: 'birthtime', label: '태어난 시', el: timeEl });
     if (!s.gender) miss.push({ id: 'gender-m', label: '성별', el: null });
@@ -1858,8 +1913,8 @@ section[id]{scroll-margin-top:10px}
     var msg = buildMessage(s);
     copyText(msg).then(function(ok){
       if (ok) {
-        setMsg('복사 완료! 이제 ② 입금 → ③ DM 발송 순서대로 진행하세요.', 'ok');
-        toast('신청 양식이 복사됐어요! 이어서 입금 안내를 확인하세요.', 'ok');
+        setMsg('복사 완료. 이어서 입금 안내를 확인해 주세요.', 'ok');
+        toast('신청 양식이 복사됐어요. 이어서 입금 안내를 확인해 주세요.', 'ok');
         setTimeout(function(){
           var pay = $('pay');
           if (pay && pay.scrollIntoView) pay.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -1903,7 +1958,7 @@ section[id]{scroll-margin-top:10px}
         fc.classList.add('flash');
         setTimeout(function(){ fc.classList.remove('flash'); }, 1500);
       }
-      toast('‘' + TIERS[card.dataset.tier].name + '’ 상품이 선택됐어요 · ' + won(TIERS[card.dataset.tier].price), 'ok');
+      toast('‘' + TIERS[card.dataset.tier].name + '’ 리포트가 선택됐어요 · ' + won(TIERS[card.dataset.tier].price), 'ok');
     });
   });
 

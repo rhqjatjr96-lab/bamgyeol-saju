@@ -3,6 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Google Analytics 4 (밤결사주 무료사주 사이트) — 방문/무료사주 이용/상품 선택/복사 행동만 집계, 개인정보 미전송 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DCK79LLXVV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-DCK79LLXVV');
+</script>
 <title>밤결사주 | 밤에 혼자 읽는 한지 사주 리포트 · 무료 사주 · 2027 정미년 신년운세</title>
 <meta name="description" content="가입 없이 무료로 보는 사주 한 장, 그리고 생년월일시 기준 '내 인생 설명서 3줄'과 2027 정미년 신호등 달력. 한지·금박 PDF 4쪽 '2027 정밀 신년운세' 7,900원. 카카오뱅크 입금 후 DM 신청.">
 <meta name="theme-color" content="#0F151F">
@@ -1829,6 +1837,12 @@ section[id]{scroll-margin-top:10px}
   function won(n){ return Number(n).toLocaleString('ko-KR') + '원'; }
   function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
 
+  /* ---------------- GA4 (이벤트 이름 + 비식별 파라미터만 전송) ---------------- */
+  function bTrack(name, params){
+    if (typeof window.gtag !== 'function') return;
+    try { window.gtag('event', name, params || {}); } catch (e) {}
+  }
+
   /* ---------------- Toast ---------------- */
   var toastEl = $('toast'), toastTimer = null;
   function toast(msg, kind){
@@ -2068,6 +2082,11 @@ section[id]{scroll-margin-top:10px}
       hour: hourVal, gender: genEl.value
     });
     if (!res.ok) { mMsg.textContent = res.error; return; }
+    bTrack('muryo_calculate', {
+      cal: cal,
+      hour_known: hourVal !== null,
+      leap: (cal === 'lunar' && mLeap.checked) ? 1 : 0
+    });
     mResult.innerHTML = buildMuryoHTML(res);
     mResult.hidden = false;
     mResult.classList.remove('reveal');
@@ -2212,6 +2231,7 @@ section[id]{scroll-margin-top:10px}
     var msg = buildMessage(s);
     copyText(msg).then(function(ok){
       if (ok) {
+        bTrack('order_copy', { type: 'form' });
         setMsg('복사 완료. 이어서 입금 안내를 확인해 주세요.', 'ok');
         toast('신청 양식이 복사됐어요. 이어서 입금 안내를 확인해 주세요.', 'ok');
         setTimeout(function(){
@@ -2241,6 +2261,10 @@ section[id]{scroll-margin-top:10px}
   });
   form.addEventListener('change', function(e){
     if (e.target.name === 'gender') clearGenderError();
+    if (e.target === tierEl && TIERS[tierEl.value]) {
+      var st = TIERS[tierEl.value];
+      bTrack('product_select', { product_id: tierEl.value, product_name: st.name, price: st.price, source: 'select' });
+    }
     render();
   });
   form.addEventListener('submit', function(e){ e.preventDefault(); handleCopy(); });
@@ -2258,6 +2282,8 @@ section[id]{scroll-margin-top:10px}
         setTimeout(function(){ fc.classList.remove('flash'); }, 1500);
       }
       toast('‘' + TIERS[card.dataset.tier].name + '’ 리포트가 선택됐어요 · ' + won(TIERS[card.dataset.tier].price), 'ok');
+      var pt = TIERS[card.dataset.tier];
+      bTrack('product_select', { product_id: card.dataset.tier, product_name: pt.name, price: pt.price, source: 'card' });
     });
   });
 
@@ -2267,7 +2293,10 @@ section[id]{scroll-margin-top:10px}
   /* ---------------- Account copy ---------------- */
   $('copyAccount').addEventListener('click', function(){
     copyText(ACCOUNT_DIGITS).then(function(ok){
-      if (ok) toast('카카오뱅크 계좌번호가 복사됐어요 · 예금주 ' + BANK_HOLDER, 'ok');
+      if (ok) {
+        bTrack('order_copy', { type: 'account' });
+        toast('카카오뱅크 계좌번호가 복사됐어요 · 예금주 ' + BANK_HOLDER, 'ok');
+      }
       else {
         var r = document.createRange();
         r.selectNodeContents($('bankNum'));

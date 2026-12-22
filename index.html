@@ -103,7 +103,7 @@ section[id]{scroll-margin-top:10px}
 .brand b{font-family:var(--serif);font-weight:800;font-size:19px;letter-spacing:-.02em;color:var(--gold-ll)}
 .brand span{font-family:var(--sans);font-size:9.5px;letter-spacing:.22em;color:var(--txt-mute);margin-left:2px}
 .top-nav{display:none;align-items:center;gap:21px;font-family:var(--sans);font-size:12.5px;letter-spacing:.04em}
-.top-nav a{color:var(--txt-soft);text-decoration:none;transition:color .15s}
+.top-nav a{color:var(--txt-soft);text-decoration:none;transition:color .15s;white-space:nowrap;flex:none}
 .top-nav a:hover{color:var(--gold-l)}
 .top-nav .nav-cta{
   padding:9px 16px;border-radius:999px;border:1px solid rgba(216,179,106,.5);
@@ -1003,11 +1003,10 @@ section[id]{scroll-margin-top:10px}
     </a>
     <div class="top-nav">
       <a href="#muryo">무료 사주</a>
-      <a href="#guide">사주 읽는 법</a>
-      <a href="#method">풀이 기준</a>
       <a href="#sample">샘플</a>
       <a href="#pricing">리포트</a>
       <a href="#pay">입금 안내</a>
+      <a href="#method">풀이 기준</a>
       <a class="nav-cta" href="#muryo">무료 보기</a>
     </div>
     <a class="top-cta-m" href="#order">신청서</a>
@@ -1033,6 +1032,8 @@ section[id]{scroll-margin-top:10px}
     </ul>
   </div>
 </header>
+
+<main>
 
 <!-- ============ FREE INSTANT SAJU (#muryo) ============ -->
 <section class="muryo" id="muryo" aria-labelledby="muryo-title">
@@ -1120,148 +1121,6 @@ section[id]{scroll-margin-top:10px}
     <article class="muryo-result" id="muryoResult" hidden aria-live="polite"></article>
   </div>
 </section>
-
-<!-- ============ EDITORIAL GUIDE (사주 읽는 법) ============ -->
-<section class="guide" id="guide" aria-labelledby="guide-title">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow on-paper">사주 읽는 법</span>
-      <h2 class="sec-title" id="guide-title">궁금한 것만 짧게</h2>
-      <p class="sec-desc">처음 사주를 펼쳐 보는 분들이 가장 많이 묻는 네 가지를 짧게 정리했습니다.</p>
-    </div>
-    <ol class="guide-grid">
-      <li class="guide-item">
-        <span class="g-no" aria-hidden="true">01</span>
-        <h3>일간(日干)이란?</h3>
-        <p>태어난 날의 천간 한 글자로, <b>‘나’를 뜻하는 글자</b>입니다. 태어난 해의 띠(년지)보다 훨씬 정확하게 나를 설명합니다.</p>
-      </li>
-      <li class="guide-item">
-        <span class="g-no" aria-hidden="true">02</span>
-        <h3>오행이 0개면 안 좋은 건가요?</h3>
-        <p>아닙니다. 비어 있는 칸은 약점이 아니라 <b>의식해서 채우면 균형이 잡히는 포인트</b>입니다.</p>
-      </li>
-      <li class="guide-item">
-        <span class="g-no" aria-hidden="true">03</span>
-        <h3>태어난 시간을 모르면 못 보나요?</h3>
-        <p>년·월·일 6글자만으로도 <b>핵심 흐름의 75~80%</b>는 다 보입니다. 시간은 나머지를 채워 주는 역할입니다.</p>
-      </li>
-      <li class="guide-item">
-        <span class="g-no" aria-hidden="true">04</span>
-        <h3>2027년 정미년(丁未)은 어떤 해?</h3>
-        <p>불(丁) 아래 마른 흙(未)이 놓인 해입니다. <b>‘확장’보다 ‘정리·구멍 막기’</b>가 유리합니다.</p>
-      </li>
-    </ol>
-  </div>
-</section>
-
-<!-- ============ METHODOLOGY (풀이 기준 · 명리 원칙) ============ -->
-<section class="method" id="method" aria-labelledby="method-title">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow on-paper">METHODOLOGY · 풀이 기준</span>
-      <h2 class="sec-title" id="method-title">밤결사주가 사주를 읽는 <span class="m-nowrap">여섯 가지 기준</span></h2>
-      <p class="sec-desc">감이나 띠 운세가 아니라, 어떤 기준으로 글자를 세고 해석하는지 먼저 밝힙니다.</p>
-    </div>
-
-    <div class="method-flow-wrap">
-      <span class="method-flow-cap">READING FLOW · 읽는 순서</span>
-      <ol class="method-flow" aria-label="풀이 순서 다섯 단계">
-        <li class="mf-step"><span class="mf-no" aria-hidden="true">1</span><span class="mf-label">원국 추출</span></li>
-        <li class="mf-step"><span class="mf-no" aria-hidden="true">2</span><span class="mf-label">진태양시·<br class="mf-br">절기 검산</span></li>
-        <li class="mf-step"><span class="mf-no" aria-hidden="true">3</span><span class="mf-label">오행·십성 균형</span></li>
-        <li class="mf-step"><span class="mf-no" aria-hidden="true">4</span><span class="mf-label">대운·2027 세운</span></li>
-        <li class="mf-step"><span class="mf-no" aria-hidden="true">5</span><span class="mf-label">현실 행동 3줄</span></li>
-      </ol>
-    </div>
-
-    <ol class="method-board">
-      <li class="method-item">
-        <span class="m-no" aria-hidden="true">01</span>
-        <div>
-          <h3>24절기 · 윤달 정밀 만세력</h3>
-          <p>설날(음력 1월 1일)이 아니라 <b>입춘(立春) 등 24절기 절입 시각</b>을 기준으로 년주·월주를 나눕니다. 양력·음력·윤달을 구분해 계산합니다.</p>
-        </div>
-      </li>
-      <li class="method-item">
-        <span class="m-no" aria-hidden="true">02</span>
-        <div>
-          <h3>한국 진태양시 보정 (−30분)</h3>
-          <p>한국 표준시(동경 135°)와 실제 태양 위치(동경 127.5° 내외)의 차이 때문에 <b>시주 경계(예: 09:10, 11:10 등)</b>에 걸린 출생 시각은 −30분 진태양시를 함께 대조합니다.</p>
-        </div>
-      </li>
-      <li class="method-item">
-        <span class="m-no" aria-hidden="true">03</span>
-        <div>
-          <h3>자시(23:30~01:30) 경계 구분</h3>
-          <p>밤 11시 30분~자정 사이 출생자는 일반 날짜 변경과 일주 변경 기준(야자시·조자시)이 달라질 수 있어, 리포트에서 <b>경계 해당 여부를 먼저 안내</b>합니다.</p>
-        </div>
-      </li>
-      <li class="method-item">
-        <span class="m-no" aria-hidden="true">04</span>
-        <div>
-          <h3>띠가 아닌 5단계 원국 분석</h3>
-          <p>① 일간(나) ② 월령(타고난 계절·기질) ③ 오행 균형과 십성 ④ 10년 대운 ⑤ 2027 정미년(丁未) 세운 순서로 겹쳐 읽습니다.</p>
-        </div>
-      </li>
-      <li class="method-item">
-        <span class="m-no" aria-hidden="true">05</span>
-        <div>
-          <h3>시간 모름(三柱) 원칙</h3>
-          <p>태어난 시각을 모를 때 시주를 억지로 추정하지 않습니다. <b>년·월·일 6글자로 확인되는 흐름(약 75~80%)만</b> 정확하게 적고, 시주 영역은 비워 둡니다.</p>
-        </div>
-      </li>
-      <li class="method-item">
-        <span class="m-no" aria-hidden="true">06</span>
-        <div>
-          <h3>공포 배제 · 행동 기준 번역</h3>
-          <p>삼재·도화·역마 같은 용어와 ‘밤결 전생록’의 12신살 기질은 겁주는 용도가 아니라, <b>반복되는 성향과 올해 피할/취할 선택지</b>로만 풀어 씁니다.</p>
-        </div>
-      </li>
-    </ol>
-
-    <p class="method-note">
-      <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.3"/><path d="M8 7.3v3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><circle cx="8" cy="5.1" r=".8" fill="currentColor"/></svg>
-      <span>무료 1초 미리보기는 표준시·절기 기준 자동 산출이며, 유료 PDF 리포트에서는 <b>진태양시·자시 경계를 직접 대조</b>합니다.</span>
-    </p>
-  </div>
-</section>
-
-<!-- ============ PRINCIPLES ============ -->
-
-<!-- ============ CHANNEL HUB (link-in-bio) ============ -->
-<section class="hub" id="hub" aria-labelledby="hub-title">
-  <div class="wrap">
-    <div class="hub-head">
-      <span class="eyebrow">CHANNELS</span>
-      <h2 class="hub-title" id="hub-title">밤결사주 채널</h2>
-    </div>
-    <div class="hub-grid">
-      <a class="hub-card" href="https://www.threads.com/@bamgyeol_saju" target="_blank" rel="noopener noreferrer" aria-label="Threads @bamgyeol_saju 열기 (새 창)">
-        <span class="hub-ic" aria-hidden="true">
-          <svg viewBox="0 0 24 24" role="img"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg>
-        </span>
-        <span class="hub-name">Threads</span>
-        <span class="hub-handle">@bamgyeol_saju</span>
-        <svg class="hub-arrow" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </a>
-
-      <button class="hub-card" type="button" id="daangnOpen" aria-haspopup="dialog" aria-controls="daangnModal" aria-label="당근 비즈프로필 QR·앱으로 열기">
-        <span class="hub-ic carrot" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="M15.6 8.4c-2.2-1.6-5.9-1.4-8.2.9-2.6 2.6-4.1 8.2-4.2 10.4-.1.9.6 1.7 1.5 1.6 2.2-.2 7.8-1.6 10.4-4.2 2.3-2.3 2.5-6 .9-8.2-.1-.2-.3-.4-.4-.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
-            <path d="M14.9 9.1c.2-2.2 1.4-3.9 3.6-4.6-.4 1.1-.4 2.2-.1 3.1.9-.5 2.1-.7 3.1-.5-1 1.8-2.6 2.7-4.6 2.7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M8.2 13.4c.9.5 1.9.5 2.9.1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-          </svg>
-        </span>
-        <span class="hub-name">당근 비즈프로필</span>
-        <span class="hub-handle">@밤결사주 · 창곡동</span>
-        <svg class="hub-arrow" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </button>
-    </div>
-  </div>
-</section>
-
-<main>
 
 <!-- ============ SAMPLE GALLERY ============ -->
 <section class="sample" id="sample" aria-labelledby="sample-title">
@@ -1694,6 +1553,111 @@ section[id]{scroll-margin-top:10px}
   </div>
 </section>
 
+<!-- ============ METHODOLOGY (풀이 기준 · 명리 원칙) ============ -->
+<section class="method" id="method" aria-labelledby="method-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow on-paper">METHODOLOGY · 풀이 기준</span>
+      <h2 class="sec-title" id="method-title">밤결사주가 사주를 읽는 <span class="m-nowrap">여섯 가지 기준</span></h2>
+      <p class="sec-desc">감이나 띠 운세가 아니라, 어떤 기준으로 글자를 세고 해석하는지 먼저 밝힙니다.</p>
+    </div>
+
+    <div class="method-flow-wrap">
+      <span class="method-flow-cap">READING FLOW · 읽는 순서</span>
+      <ol class="method-flow" aria-label="풀이 순서 다섯 단계">
+        <li class="mf-step"><span class="mf-no" aria-hidden="true">1</span><span class="mf-label">원국 추출</span></li>
+        <li class="mf-step"><span class="mf-no" aria-hidden="true">2</span><span class="mf-label">진태양시·<br class="mf-br">절기 검산</span></li>
+        <li class="mf-step"><span class="mf-no" aria-hidden="true">3</span><span class="mf-label">오행·십성 균형</span></li>
+        <li class="mf-step"><span class="mf-no" aria-hidden="true">4</span><span class="mf-label">대운·2027 세운</span></li>
+        <li class="mf-step"><span class="mf-no" aria-hidden="true">5</span><span class="mf-label">현실 행동 3줄</span></li>
+      </ol>
+    </div>
+
+    <ol class="method-board">
+      <li class="method-item">
+        <span class="m-no" aria-hidden="true">01</span>
+        <div>
+          <h3>24절기 · 윤달 정밀 만세력</h3>
+          <p>설날(음력 1월 1일)이 아니라 <b>입춘(立春) 등 24절기 절입 시각</b>을 기준으로 년주·월주를 나눕니다. 양력·음력·윤달을 구분해 계산합니다.</p>
+        </div>
+      </li>
+      <li class="method-item">
+        <span class="m-no" aria-hidden="true">02</span>
+        <div>
+          <h3>한국 진태양시 보정 (−30분)</h3>
+          <p>한국 표준시(동경 135°)와 실제 태양 위치(동경 127.5° 내외)의 차이 때문에 <b>시주 경계(예: 09:10, 11:10 등)</b>에 걸린 출생 시각은 −30분 진태양시를 함께 대조합니다.</p>
+        </div>
+      </li>
+      <li class="method-item">
+        <span class="m-no" aria-hidden="true">03</span>
+        <div>
+          <h3>자시(23:30~01:30) 경계 구분</h3>
+          <p>밤 11시 30분~자정 사이 출생자는 일반 날짜 변경과 일주 변경 기준(야자시·조자시)이 달라질 수 있어, 리포트에서 <b>경계 해당 여부를 먼저 안내</b>합니다.</p>
+        </div>
+      </li>
+      <li class="method-item">
+        <span class="m-no" aria-hidden="true">04</span>
+        <div>
+          <h3>띠가 아닌 5단계 원국 분석</h3>
+          <p>① 일간(나) ② 월령(타고난 계절·기질) ③ 오행 균형과 십성 ④ 10년 대운 ⑤ 2027 정미년(丁未) 세운 순서로 겹쳐 읽습니다.</p>
+        </div>
+      </li>
+      <li class="method-item">
+        <span class="m-no" aria-hidden="true">05</span>
+        <div>
+          <h3>시간 모름(三柱) 원칙</h3>
+          <p>태어난 시각을 모를 때 시주를 억지로 추정하지 않습니다. <b>년·월·일 6글자로 확인되는 흐름(약 75~80%)만</b> 정확하게 적고, 시주 영역은 비워 둡니다.</p>
+        </div>
+      </li>
+      <li class="method-item">
+        <span class="m-no" aria-hidden="true">06</span>
+        <div>
+          <h3>공포 배제 · 행동 기준 번역</h3>
+          <p>삼재·도화·역마 같은 용어와 ‘밤결 전생록’의 12신살 기질은 겁주는 용도가 아니라, <b>반복되는 성향과 올해 피할/취할 선택지</b>로만 풀어 씁니다.</p>
+        </div>
+      </li>
+    </ol>
+
+    <p class="method-note">
+      <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6.2" stroke="currentColor" stroke-width="1.3"/><path d="M8 7.3v3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/><circle cx="8" cy="5.1" r=".8" fill="currentColor"/></svg>
+      <span>무료 1초 미리보기는 표준시·절기 기준 자동 산출이며, 유료 PDF 리포트에서는 <b>진태양시·자시 경계를 직접 대조</b>합니다.</span>
+    </p>
+  </div>
+</section>
+
+<!-- ============ EDITORIAL GUIDE (사주 읽는 법) ============ -->
+<section class="guide" id="guide" aria-labelledby="guide-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow on-paper">사주 읽는 법</span>
+      <h2 class="sec-title" id="guide-title">궁금한 것만 짧게</h2>
+      <p class="sec-desc">처음 사주를 펼쳐 보는 분들이 가장 많이 묻는 네 가지를 짧게 정리했습니다.</p>
+    </div>
+    <ol class="guide-grid">
+      <li class="guide-item">
+        <span class="g-no" aria-hidden="true">01</span>
+        <h3>일간(日干)이란?</h3>
+        <p>태어난 날의 천간 한 글자로, <b>‘나’를 뜻하는 글자</b>입니다. 태어난 해의 띠(년지)보다 훨씬 정확하게 나를 설명합니다.</p>
+      </li>
+      <li class="guide-item">
+        <span class="g-no" aria-hidden="true">02</span>
+        <h3>오행이 0개면 안 좋은 건가요?</h3>
+        <p>아닙니다. 비어 있는 칸은 약점이 아니라 <b>의식해서 채우면 균형이 잡히는 포인트</b>입니다.</p>
+      </li>
+      <li class="guide-item">
+        <span class="g-no" aria-hidden="true">03</span>
+        <h3>태어난 시간을 모르면 못 보나요?</h3>
+        <p>년·월·일 6글자만으로도 <b>핵심 흐름의 75~80%</b>는 다 보입니다. 시간은 나머지를 채워 주는 역할입니다.</p>
+      </li>
+      <li class="guide-item">
+        <span class="g-no" aria-hidden="true">04</span>
+        <h3>2027년 정미년(丁未)은 어떤 해?</h3>
+        <p>불(丁) 아래 마른 흙(未)이 놓인 해입니다. <b>‘확장’보다 ‘정리·구멍 막기’</b>가 유리합니다.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
 <!-- ============ FAQ ============ -->
 <section class="faq" id="faq" aria-labelledby="faq-title">
   <div class="wrap">
@@ -1734,6 +1698,39 @@ section[id]{scroll-margin-top:10px}
   </div>
 </section>
 
+<!-- ============ CHANNEL HUB (link-in-bio) ============ -->
+<section class="hub" id="hub" aria-labelledby="hub-title">
+  <div class="wrap">
+    <div class="hub-head">
+      <span class="eyebrow">CHANNELS</span>
+      <h2 class="hub-title" id="hub-title">밤결사주 채널</h2>
+    </div>
+    <div class="hub-grid">
+      <a class="hub-card" href="https://www.threads.com/@bamgyeol_saju" target="_blank" rel="noopener noreferrer" aria-label="Threads @bamgyeol_saju 열기 (새 창)">
+        <span class="hub-ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" role="img"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg>
+        </span>
+        <span class="hub-name">Threads</span>
+        <span class="hub-handle">@bamgyeol_saju</span>
+        <svg class="hub-arrow" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+
+      <button class="hub-card" type="button" id="daangnOpen" aria-haspopup="dialog" aria-controls="daangnModal" aria-label="당근 비즈프로필 QR·앱으로 열기">
+        <span class="hub-ic carrot" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M15.6 8.4c-2.2-1.6-5.9-1.4-8.2.9-2.6 2.6-4.1 8.2-4.2 10.4-.1.9.6 1.7 1.5 1.6 2.2-.2 7.8-1.6 10.4-4.2 2.3-2.3 2.5-6 .9-8.2-.1-.2-.3-.4-.4-.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+            <path d="M14.9 9.1c.2-2.2 1.4-3.9 3.6-4.6-.4 1.1-.4 2.2-.1 3.1.9-.5 2.1-.7 3.1-.5-1 1.8-2.6 2.7-4.6 2.7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M8.2 13.4c.9.5 1.9.5 2.9.1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="hub-name">당근 비즈프로필</span>
+        <span class="hub-handle">@밤결사주 · 창곡동</span>
+        <svg class="hub-arrow" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 9.5 9.5 2.5M4 2.5h5.5V8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
 </main>
 
 <!-- ============ FOOTER ============ -->
@@ -1753,6 +1750,7 @@ section[id]{scroll-margin-top:10px}
     <p class="copyright">© 2026 BAMGYEOL SAJU · 밤결사주</p>
   </div>
 </footer>
+
 
 <!-- ============ MOBILE STICKY CTA ============ -->
 <div class="mobile-cta" id="mobileCta" aria-hidden="true">

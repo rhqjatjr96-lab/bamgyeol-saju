@@ -617,6 +617,15 @@ section[id]{scroll-margin-top:10px}
 .addon-note strong{display:block;font-family:var(--serif);font-weight:800;font-size:16px;color:#F1E7D2;letter-spacing:-.015em}
 .addon-note strong em{font-style:normal;color:var(--gold-l)}
 .addon-note small{display:block;margin-top:4px;font-family:var(--sans);font-size:12px;line-height:1.7;color:var(--txt-soft)}
+.price-group{margin-top:34px}
+.price-group + .price-group{margin-top:46px}
+.price-group-head{padding:0 2px 15px;border-bottom:1px solid rgba(216,179,106,.28)}
+.pg-kicker{display:block;font-family:var(--sans);font-size:10px;font-weight:700;letter-spacing:.2em;color:var(--gold);line-height:1.5}
+.pg-title{margin-top:4px;display:flex;align-items:center;flex-wrap:wrap;gap:6px 9px;font-family:var(--serif);font-weight:800;font-size:clamp(19px,5.2vw,24px);letter-spacing:-.02em;color:#F7F2E7;line-height:1.4}
+.pg-title em{font-style:normal;font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:.05em;color:var(--gold-l);border:1px solid rgba(216,179,106,.42);padding:2px 8px;border-radius:999px;line-height:1.5}
+.pg-desc{margin-top:5px;font-size:13px;line-height:1.75;color:var(--txt-soft);word-break:keep-all}
+.price-group .price-grid{margin-top:0;border-top:0}
+.select optgroup{background:#0E1520;color:var(--gold-l);font-family:var(--sans);font-size:12px;font-weight:700}
 
 /* ---------- Order form ---------- */
 .order{position:relative;background:linear-gradient(180deg,#0A0F17 0%,#101724 100%);padding:74px 0 72px}
@@ -967,6 +976,9 @@ section[id]{scroll-margin-top:10px}
   .price-grid{grid-template-columns:repeat(3,1fr)}
   .price-card:nth-child(even){border-left:0}
   .price-card:not(:nth-child(3n+1)){border-left:1px solid rgba(216,179,106,.16)}
+  .price-grid--theme{grid-template-columns:repeat(2,1fr)}
+  .price-grid--theme .price-card:nth-child(even){border-left:1px solid rgba(216,179,106,.16)}
+  .price-grid--theme .price-card:nth-child(odd){border-left:0}
 }
 @media (max-width:1023px){
   .mobile-cta{display:flex}
@@ -1017,7 +1029,7 @@ section[id]{scroll-margin-top:10px}
     <ul class="hero-chips" aria-label="핵심 안내">
       <li>근거부터 보여드립니다</li>
       <li>한지 PDF 리포트</li>
-      <li>4,900원부터</li>
+      <li>3,900원부터</li>
     </ul>
   </div>
 </header>
@@ -1366,11 +1378,17 @@ section[id]{scroll-margin-top:10px}
   <div class="wrap">
     <div class="sec-head">
       <span class="eyebrow">REPORTS · 한지 리포트</span>
-      <h2 class="sec-title" id="pricing-title">여섯 가지 한지 리포트</h2>
+      <h2 class="sec-title" id="pricing-title">열 가지 한지 리포트</h2>
       <p class="sec-desc">궁금한 주제부터 고르세요. 신청하신 생년월일시로 그분만을 위해 쓰고, 한지·금박 감성의 PDF로 보내드립니다.</p>
     </div>
 
-    <div class="price-grid" role="group" aria-label="상품 가격표">
+    <div class="price-group">
+      <div class="price-group-head">
+        <span class="pg-kicker">GROUP A</span>
+        <h3 class="pg-title">사주 정밀 리포트 <em>6종</em></h3>
+        <p class="pg-desc">생년월일시 원국을 먼저 깊이 읽는 한지 PDF 리포트</p>
+      </div>
+      <div class="price-grid" role="group" aria-label="사주 정밀 리포트 6종">
       <button class="price-card" type="button" data-tier="premium" aria-pressed="true">
         <span class="pc-kicker">01 · 가장 많이 찾는 리포트</span>
         <span class="pc-top">
@@ -1454,6 +1472,72 @@ section[id]{scroll-margin-top:10px}
         </span>
         <span class="pc-pick"><span class="pc-pick-txt">이 리포트로 신청하기</span><span class="pc-radio" aria-hidden="true"></span></span>
       </button>
+      </div>
+    </div>
+
+    <div class="price-group">
+      <div class="price-group-head">
+        <span class="pg-kicker">GROUP B</span>
+        <h3 class="pg-title">함께 읽는 별책 · 테마 <em>4종</em></h3>
+        <p class="pg-desc">원국 위에 가볍게 얹어 읽는 별책 — 타로 · MBTI · 이름 · 잠금화면 카드</p>
+      </div>
+      <div class="price-grid price-grid--theme" role="group" aria-label="함께 읽는 별책 · 테마 4종">
+      <button class="price-card" type="button" data-tier="tarot" aria-pressed="false">
+        <span class="pc-kicker">07 · 즉석 질문</span>
+        <span class="pc-top">
+          <span class="pc-name">밤결 타로 3장 — 즉석 질문</span>
+          <span class="pc-meta">PDF 2쪽</span>
+        </span>
+        <span class="pc-desc">지금 그 사람 속마음 · 연락 올까 · 이 선택이 맞을까</span>
+        <span class="pc-price">
+          <strong class="pc-now">4,900<small>원</small></strong>
+          <span class="pc-unit">2쪽 한지 PDF 소장본</span>
+        </span>
+        <span class="pc-pick"><span class="pc-pick-txt">이 리포트로 신청하기</span><span class="pc-radio" aria-hidden="true"></span></span>
+      </button>
+
+      <button class="price-card" type="button" data-tier="mbti" aria-pressed="false">
+        <span class="pc-kicker">08 · 성격 교차</span>
+        <span class="pc-top">
+          <span class="pc-name">MBTI × 사주 본캐 교차 리포트</span>
+          <span class="pc-meta">PDF 3쪽</span>
+        </span>
+        <span class="pc-desc">내가 아는 내 성격(MBTI)과 사주 글자 속 본캐 비교</span>
+        <span class="pc-price">
+          <strong class="pc-now">5,900<small>원</small></strong>
+          <span class="pc-unit">3쪽 한지 PDF 소장본</span>
+        </span>
+        <span class="pc-pick"><span class="pc-pick-txt">이 리포트로 신청하기</span><span class="pc-radio" aria-hidden="true"></span></span>
+      </button>
+
+      <button class="price-card" type="button" data-tier="namehak" aria-pressed="false">
+        <span class="pc-kicker">09 · 이름 오행</span>
+        <span class="pc-top">
+          <span class="pc-name">성명학 · 내 이름 오행 점검</span>
+          <span class="pc-meta">PDF 2쪽</span>
+        </span>
+        <span class="pc-desc">내 사주에 비어 있는 오행을 이름이 채워 주는지 확인</span>
+        <span class="pc-price">
+          <strong class="pc-now">6,900<small>원</small></strong>
+          <span class="pc-unit">2쪽 한지 PDF 소장본</span>
+        </span>
+        <span class="pc-pick"><span class="pc-pick-txt">이 리포트로 신청하기</span><span class="pc-radio" aria-hidden="true"></span></span>
+      </button>
+
+      <button class="price-card" type="button" data-tier="luckcard" aria-pressed="false">
+        <span class="pc-kicker">10 · 2027 잠금화면</span>
+        <span class="pc-top">
+          <span class="pc-name">2027 행운 코드 잠금화면 카드</span>
+          <span class="pc-meta">배경화면 + 1쪽</span>
+        </span>
+        <span class="pc-desc">부족한 오행 컬러 · 숫자 · 조심할 달을 잠금화면 1장으로</span>
+        <span class="pc-price">
+          <strong class="pc-now">3,900<small>원</small></strong>
+          <span class="pc-unit">잠금화면 PNG + 1쪽 한지 PDF</span>
+        </span>
+        <span class="pc-pick"><span class="pc-pick-txt">이 리포트로 신청하기</span><span class="pc-radio" aria-hidden="true"></span></span>
+      </button>
+      </div>
     </div>
 
     <div class="addon-note">
@@ -1486,12 +1570,20 @@ section[id]{scroll-margin-top:10px}
           <label for="tier">상품 선택 <span class="req">필수</span></label>
           <div class="select-wrap">
             <select class="select" id="tier" name="tier">
-              <option value="premium" selected>2027 정밀 신년운세 · 7,900원</option>
-              <option value="love">연애·썸·재회 속마음 풀이 · 9,900원</option>
-              <option value="work">직장·이직·돈의 결 · 9,900원</option>
-              <option value="pastlife">밤결 전생록 · 4,900원</option>
-              <option value="couple">커플 궁합 · 두 사람 대조 · 15,900원</option>
-              <option value="daewoon">프리미엄 10년 대운 종합 · 29,000원</option>
+              <optgroup label="사주 정밀 리포트 (6종)">
+                <option value="premium" selected>2027 정밀 신년운세 · 7,900원</option>
+                <option value="love">연애·썸·재회 속마음 풀이 · 9,900원</option>
+                <option value="work">직장·이직·돈의 결 · 9,900원</option>
+                <option value="pastlife">밤결 전생록 · 4,900원</option>
+                <option value="couple">커플 궁합 · 두 사람 대조 · 15,900원</option>
+                <option value="daewoon">프리미엄 10년 대운 종합 · 29,000원</option>
+              </optgroup>
+              <optgroup label="함께 읽는 별책 · 테마 (4종)">
+                <option value="tarot">밤결 타로 3장 — 즉석 질문 · 4,900원</option>
+                <option value="mbti">MBTI × 사주 본캐 교차 리포트 · 5,900원</option>
+                <option value="namehak">성명학 · 내 이름 오행 점검 · 6,900원</option>
+                <option value="luckcard">2027 행운 코드 잠금화면 카드 · 3,900원</option>
+              </optgroup>
             </select>
           </div>
         </div>
@@ -1548,6 +1640,7 @@ section[id]{scroll-margin-top:10px}
         <div class="field">
           <label for="worry">가장 궁금한 고민 1가지 <span class="req">필수</span></label>
           <textarea class="textarea" id="worry" name="worry" rows="3" maxlength="240" placeholder="예: 2027년 이직을 해도 될까요? / 그 사람과 재회 가능할까요?" enterkeyhint="done"></textarea>
+          <p class="hint" id="worryHint" hidden></p>
         </div>
 
         <label class="addon" for="addon">
@@ -1649,7 +1742,7 @@ section[id]{scroll-margin-top:10px}
       </details>
       <details class="faq-item">
         <summary>결과는 어떤 형태로 받게 되나요?</summary>
-        <div class="answer">모든 유료 상품은 한지·금박 감성의 <b>PDF</b>로 보내드립니다. 2027 정밀 신년운세 · 연애 · 썸 · 재회 속마음 풀이 · 직장 · 이직 · 돈의 결은 4쪽, 밤결 전생록은 3쪽, 커플 궁합 · 두 사람 대조는 5~6쪽, 프리미엄 10년 대운 종합은 8~10쪽입니다.</div>
+        <div class="answer">모든 유료 상품은 한지·금박 감성의 <b>PDF</b>로 보내드립니다. 2027 정밀 신년운세 · 연애 · 썸 · 재회 속마음 풀이 · 직장 · 이직 · 돈의 결은 4쪽, 밤결 전생록은 3쪽, 커플 궁합 · 두 사람 대조는 5~6쪽, 프리미엄 10년 대운 종합은 8~10쪽입니다. 함께 읽는 별책은 밤결 타로 3장 2쪽, MBTI × 사주 본캐 교차 리포트 3쪽, 성명학 · 내 이름 오행 점검 2쪽이고, 2027 행운 코드 잠금화면 카드는 폰 배경화면 이미지와 1쪽 PDF로 보내드립니다.</div>
       </details>
       <details class="faq-item">
         <summary>질문은 어떻게 더하나요?</summary>
@@ -1661,7 +1754,7 @@ section[id]{scroll-margin-top:10px}
       </details>
       <details class="faq-item">
         <summary>가격은 어떻게 되나요?</summary>
-        <div class="answer">2027 정밀 신년운세 7,900원 · 연애 · 썸 · 재회 속마음 풀이 9,900원 · 직장 · 이직 · 돈의 결 9,900원 · 밤결 전생록 4,900원 · 커플 궁합 · 두 사람 대조 15,900원 · 프리미엄 10년 대운 종합 29,000원입니다. 질문을 하나 더하는 옵션은 +2,900원이고, 입금 금액은 신청서에 자동으로 합산됩니다.</div>
+        <div class="answer">사주 정밀 리포트는 2027 정밀 신년운세 7,900원 · 연애 · 썸 · 재회 속마음 풀이 9,900원 · 직장 · 이직 · 돈의 결 9,900원 · 밤결 전생록 4,900원 · 커플 궁합 · 두 사람 대조 15,900원 · 프리미엄 10년 대운 종합 29,000원입니다. 함께 읽는 별책은 밤결 타로 3장 4,900원 · MBTI × 사주 본캐 교차 리포트 5,900원 · 성명학 · 내 이름 오행 점검 6,900원 · 2027 행운 코드 잠금화면 카드 3,900원입니다. 질문을 하나 더하는 옵션은 +2,900원이고, 입금 금액은 신청서에 자동으로 합산됩니다.</div>
       </details>
     </div>
   </div>
@@ -1743,7 +1836,11 @@ section[id]{scroll-margin-top:10px}
     work:     { name: '직장 · 이직 · 돈의 결',              dmName: '직장 · 이직 · 돈의 결 (PDF 4쪽)',                  price: 9900 },
     pastlife: { name: '밤결 전생록 — 전생엔 무엇이었을까',   dmName: '밤결 전생록 — 전생엔 무엇이었을까 (PDF 3쪽)',        price: 4900 },
     couple:   { name: '커플 궁합 · 두 사람 대조',            dmName: '커플 궁합 · 두 사람 대조 (PDF 5~6쪽)',              price: 15900 },
-    daewoon:  { name: '프리미엄 10년 대운 종합',            dmName: '프리미엄 10년 대운 종합 (PDF 8~10쪽)',              price: 29000 }
+    daewoon:  { name: '프리미엄 10년 대운 종합',            dmName: '프리미엄 10년 대운 종합 (PDF 8~10쪽)',              price: 29000 },
+    tarot:    { name: '밤결 타로 3장 — 즉석 질문',          dmName: '밤결 타로 3장 — 즉석 질문 (PDF 2쪽)',               price: 4900 },
+    mbti:     { name: 'MBTI × 사주 본캐 교차 리포트',        dmName: 'MBTI × 사주 본캐 교차 리포트 (PDF 3쪽)',           price: 5900 },
+    namehak:  { name: '성명학 · 내 이름 오행 점검',           dmName: '성명학 · 내 이름 오행 점검 (PDF 2쪽)',              price: 6900 },
+    luckcard: { name: '2027 행운 코드 잠금화면 카드',         dmName: '2027 행운 코드 잠금화면 카드 (배경화면 + PDF 1쪽)',  price: 3900 }
   };
   var ADDON_PRICE = 2900;
   var ACCOUNT = '3333-05-0450006';
@@ -2011,13 +2108,23 @@ section[id]{scroll-margin-top:10px}
   mSyncLeap();
 
   /* =========================================================
-     ORDER FORM (paid 3 tiers)
+     ORDER FORM (paid 10 editions)
      ========================================================= */
   var form = $('orderForm');
   var nickEl = $('nick'), tierEl = $('tier'), birthEl = $('birth'), timeEl = $('birthtime'), worryEl = $('worry'), addonEl = $('addon');
   var previewEl = $('preview'), totalView = $('totalView'), payTotal = $('payTotal'), chosenLine = $('chosenLine');
   var copyMsgText = $('copyMsgText');
   var priceCards = Array.prototype.slice.call(document.querySelectorAll('.price-card'));
+  var worryHint = $('worryHint');
+  var WORRY_HINTS = {
+    mbti: 'MBTI 유형(예: INFP)을 고민 칸에 함께 적어 주세요.',
+    namehak: '한자 이름을 고민 칸에 함께 적어 주세요.'
+  };
+  function syncWorryHint(){
+    var msg = WORRY_HINTS[tierEl.value] || '';
+    worryHint.textContent = msg;
+    worryHint.hidden = !msg;
+  }
 
   function getState(){
     var calEl = form.querySelector('input[name="cal"]:checked');
@@ -2079,6 +2186,7 @@ section[id]{scroll-margin-top:10px}
     payTotal.textContent = won(total);
     chosenLine.textContent = t.name + ' · ' + won(t.price);
     syncPriceCards();
+    syncWorryHint();
   }
 
   /* ---------------- Validation ---------------- */
